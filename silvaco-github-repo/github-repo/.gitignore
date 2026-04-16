@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# Model Checkpoints (too large for git)
+silvaco-model/
+silvaco-model-final/
+*.bin
+*.safetensors
+checkpoint-*/
+
+# Data (add large datasets to .gitignore)
+silvaco_dataset_train.json
+Silvaco_Examples_Student.zip
+*.zip
+
+# Training outputs
+wandb/
+runs/
+logs/
+*.log
+
+# Generated files
+train_split.json
+val_split.json
+dataset_statistics.json
+circuit_type_distribution.png
+benchmark_results.json
+
+# Temporary files
+*.tmp
+*.bak
+temp/
+tmp/

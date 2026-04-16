@@ -1,0 +1,10 @@
+{
+  "total_samples": 713,
+  "train_samples": 570,
+  "val_samples": 143,
+  "avg_instruction_length": 1158.0757363253856,
+  "avg_output_length": 7533.711079943899,
+  "avg_instruction_tokens": 289.5189340813464,
+  "avg_output_tokens": 1883.4277699859747,
+  "avg_total_tokens": 2172.946704067321
+}
